@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+body {
+    width: 100%;
+    height: 100vh;
+    background-color: #f0f2f5; 
+}
+nav {
+    width: 100%;
+    height: 50px;
+    background-color: #ffffff;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+    border-bottom: 1px solid rgb(166, 217, 47);
+}
+
+.nav-prof {
+    width: 35px;
+    height: 35px;
+    background-color: #6c63ff;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-1 {
+    display: flex;
+    align-items: center;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-left: 20px;
+    background-color: #ffffff;
+    transition: background-color 0.3s;
+}
+
+.nav-1:hover {
+    background-color: #eaeaea;
+    cursor: pointer;
+}
+
+.nav-1 i {
+    color: #333;
+}
+
+.nav-1 p {
+    margin-left: 10px;
+    color: #333;
+    font-size: 16px;
+}
+
+.nav-cross {
+    width: 50px;
+    margin-left: auto;
+    color: #888;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nav-cross i:hover {
+    color: #e74c3c; 
+    cursor: pointer;
+}
+
+.nav-2 {
+    margin-left: 10px;
+}
+
+.nav-symbol {
+    margin-left: auto;
+    display: flex;
+}
+
+.nav-symbol > div {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-symbol > div:hover {
+    background-color: #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.nav-sec{
+    height: 50px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    
+}
+.icon i{
+    padding:15px 20px;
+}
+.nav-sec .search{
+    border-radius: 10px;
+}
+.search #m1{
+    width: 1350px;
+    height: 35px;
+    border-radius: 10px;
+    border: 2px solid rgb(208, 12, 179);
+}
+.right-end{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0px 40px;
+    
+}
+#m2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; 
+}
+
+#m2 i {
+    font-size: 20px;  
+    color: white;      
+    line-height: 1;    
+}
+.main-nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    justify-content: end;
+    align-items: center;
+    margin:10px;
+}
+
+.main-nav p{
+    font-size: 16px;
+}
+#m0{
+    font-size: 25px;
+}
+.name{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.name p{
+    font-size: 100px;
+}
+.name input{
+    margin-top: 40px;
+    width:50% ;
+    height: 5vh;
+    border-radius: 20px;
+    padding-left: 20px;
+}
+
+.nav-symbol :hover{
+    background-color: red;
+    cursor: pointer;
+    color: white;
+}
